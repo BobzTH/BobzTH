@@ -27,4 +27,4 @@ hey, I'm Bobby. I build hospitality tooling, consumer apps and the odd physical 
 
 <img alt="GitHub contributions: this week, current streak, best day this week, last 12 months" src="assets/box-office.svg" width="100%">
 
-<p align="center"><sub>Oxford, UK &nbsp;·&nbsp; BHLabs &nbsp;·&nbsp; every graphic here is a hand-made SVG, refreshed daily by <a href="scripts/generate.mjs">one Node script</a></sub></p>
+<p align="center"><sub>Oxford, UK &nbsp;·&nbsp; BHLabs &nbsp;·&nbsp; every graphic here is a hand-made SVG, refreshed daily by <a href="https://github.com/BobzTH/BobzTH/blob/main/scripts/generate.mjs">one Node script</a></sub></p>
